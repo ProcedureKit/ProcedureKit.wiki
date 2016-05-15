@@ -26,7 +26,7 @@ This guide is organised in the same way, explaining each layer as we go, from bo
 3. [[Gated Operation]]
 4. [[Delay Operation]]
 5. [[Group Operation]]
-6. [[Network Operation]]
+6. [[URLSessionTask Operation]]
 7. [[Reachable Operation]]
 8. [[Repeated Operation]]
 9. [[Retry Operation]]
