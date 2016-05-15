@@ -1,5 +1,3 @@
-What is this all about, and what have you done with `NSOperation`?
-
 *Operations* is a framework which provides advanced features to [`NSOperation`](https://developer.apple.com/library/ios/documentation/Cocoa/Reference/NSOperation_class/) and [`NSOperationQueue`](https://developer.apple.com/library/ios/documentation/Cocoa/Reference/NSOperationQueue_class/index.html#//apple_ref/occ/cl/NSOperationQueue). 
 
 `Operation` is a subclass of `NSOperation` and is used to perform *work* on an instance of `OperationQueue` which is a subclass of `NSOperationQueue`. `Operation` itself however is an abstract class and should always be subclassed to perform specialized *work*.
