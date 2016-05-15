@@ -6,7 +6,7 @@ This guide is organised in the same way, explaining each layer as we go, from bo
 
 ## Getting Started
 
-1. What is Operations?
+1. [[What-Is-Operations.md]]
 2. Installing
 3. `MyFirstOperation`
 4. Scheduling
