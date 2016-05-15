@@ -21,16 +21,16 @@ This guide is organised in the same way, explaining each layer as we go, from bo
 
 ## Operations
 
-1. Block Operation
-2. Composed Operation
-3. Gated Operation
-4. Delay Operation
-5. Group Operation
-6. Network Operation
-7. Reachable Operation
-8. Repeated Operation
-9. Retry Operation
-10. CloudKit Operation
+1. [[Block Operation]]
+2. [[Composed Operation]]
+3. [[Gated Operation]]
+4. [[Delay Operation]]
+5. [[Group Operation]]
+6. [[Network Operation]]
+7. [[Reachable Operation]]
+8. [[Repeated Operation]]
+9. [[Retry Operation]]
+10. [[CloudKit Operation]]
 
 ## iOS Only Operations
 1. UI Operation 
