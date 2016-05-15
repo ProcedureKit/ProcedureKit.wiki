@@ -33,10 +33,10 @@ This guide is organised in the same way, explaining each layer as we go, from bo
 10. [[CloudKit Operation]]
 
 ## iOS Only Operations
-1. UI Operation 
-2. Alert Operation
-3. Location Operation(s)
-4. Webpage Operation
+1. [[UI Operation]] 
+2. [[Alert Operation]]
+3. [[Location Operation(s)]]
+4. [[Webpage Operation]]
 
 ## Advanced
 1. Capabilities
