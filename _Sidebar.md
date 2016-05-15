@@ -5,11 +5,16 @@
 * [[Gate Operation]]
 * [[Delay Operation]]
 * [[Group Operation]]
-* [[Network Operation]]
+* [[URLSessionTask Operation]]
 * [[Reachable Operation]]
 * [[Repeated Operation]]
 * [[Retry Operation]]
 * [[CloudKit Operation]]
+* [[Alert Operation]]
+* [[UI Operation]]
+* [[Location Operations]]
+* [[Webpage Operations]]
+* [[OpenInSafari Operations]]
 
 #### Conditions
 * [[Condition]]
@@ -17,3 +22,15 @@
 * [[Composed Condition]]
 * [[Not Condition]]
 * [[Silent Condition]]
+* [[Mutually Exclusive]]
+* [[No Failed Dependencies Condition]]
+* [[Remote Notification Condition]]
+* [[User Confirmation Condition]]
+* [[User Notification Condition]]
+
+#### Observers
+* [[Observers]]
+* [[Block Observer]]
+* [[Background Observer]]
+* [[Network Observer]]
+* [[Timeout Observer]]
