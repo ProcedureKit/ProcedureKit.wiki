@@ -9,8 +9,8 @@ This guide is organised in the same way, explaining each layer as we go, from bo
 1. [[What Is Operations?]]
 2. [[Installing]]
 3. [[MyFirstOperation]]
-4. Scheduling
-5. Dependencies
+4. [[Scheduling]]
+5. [[Dependencies]]
 
 ## Core Library Features
 
