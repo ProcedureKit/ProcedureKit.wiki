@@ -14,10 +14,10 @@ This guide is organised in the same way, explaining each layer as we go, from bo
 
 ## Core Library Features
 
-1. Observers
-2. Conditions
-3. Logging
-4. Mutual Exclusion
+1. [[Observers]]
+2. [[Conditions]]
+3. [[Logging]]
+4. [[Mutual Exclusion]]
 
 ## Operations
 
