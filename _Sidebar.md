@@ -2,7 +2,7 @@
 * [[Operation]]
 * [[Block Operation]]
 * [[Composed Operation]]
-* [[Gate Operation]]
+* [[Gated Operation]]
 * [[Delay Operation]]
 * [[Group Operation]]
 * [[URLSessionTask Operation]]
