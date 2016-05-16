@@ -41,3 +41,11 @@
 * [[Background Observer]]
 * [[Network Observer]]
 * [[Timeout Observer]]
+
+#### Capabilities
+* [[Location Capability]]
+* [[Calendar Capability]]
+* [[Cloud Capability]]
+* [[Health Capability]]
+* [[Passbook Capability]]
+* [[Photos Capability]]
