@@ -31,6 +31,13 @@
 #### Observers
 * [[Observers]]
 * [[Block Observer]]
+    - [[Will Execute Observer]] 
+    - [[Will Cancel Observer]] 
+    - [[Did Cancel Observer]] 
+    - [[Produced Operation Observer]] 
+    - [[Will Add Child Observer]] 
+    - [[Will Finish Observer]] 
+    - [[Did Finish Observer]] 
 * [[Background Observer]]
 * [[Network Observer]]
 * [[Timeout Observer]]
