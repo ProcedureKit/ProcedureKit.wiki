@@ -40,7 +40,7 @@ This guide is organised in the same way, explaining each layer as we go, from bo
 
 ## Advanced
 1. [[Capabilities]]
-2. [[Cancelation]]
+2. [[Cancellation]]
 3. [[Injecting Results]]
 4. [[Custom Logging]]
 5. [[Groups]]
