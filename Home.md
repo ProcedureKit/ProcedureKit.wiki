@@ -39,8 +39,8 @@ This guide is organised in the same way, explaining each layer as we go, from bo
 4. [[Webpage Operation]]
 
 ## Advanced
-1. Capabilities
-2. Cancelation
-3. Injecting Results
-4. Custom Logging
-5. Groups
+1. [[Capabilities]]
+2. [[Cancelation]]
+3. [[Injecting Results]]
+4. [[Custom Logging]]
+5. [[Groups]]
