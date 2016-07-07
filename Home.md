@@ -44,3 +44,11 @@ This guide is organised in the same way, explaining each layer as we go, from bo
 3. [[Injecting Results]]
 4. [[Custom Logging]]
 5. [[Groups]]
+
+## Asking questions & getting help
+
+Feel free to ask questions on Issues in the project. You will likely get a response from Dan or a contributor within a day. If you can share code samples, verbose logs, it often helps. Similarly, searching closed issues might help answer your question too 😀. There is also a Slack team where more free flowed discussion of _Operations_ happens. To join, send [@danthorpe](http://twitter.com/danthorpe) a direct message (they're open to everyone!) including your email address, and you'll receive an invite 😁
+
+Lastly, we're going to collect, in no particular order, examples of common tasks and what we consider _best practices_ for solving them here. 
+
+
