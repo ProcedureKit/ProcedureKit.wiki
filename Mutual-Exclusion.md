@@ -1,5 +1,3 @@
-# Mutually Exclusive
-
 A condition can assert whether its operation should be evaluated with mutual exclusion of other operations. This can be very handy for preventing operations from executing at the same time.
 
 For example, if our application presents a modal alert, by executing this in the context of an operation with a mutually exclusive condition, it will prevent any other modal alert from being presented. Given the nature of event based applications this would otherwise be quite tricky. With Operations this can be done like this:
