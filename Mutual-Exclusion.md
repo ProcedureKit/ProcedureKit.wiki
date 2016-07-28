@@ -2,7 +2,7 @@ A condition can assert whether its operation should be evaluated with mutual exc
 
 For example, if our application presents a modal alert, by executing this in the context of an operation with a mutually exclusive condition, it will prevent any other modal alert from being presented. Given the nature of event based applications this would otherwise be quite tricky. With Operations this can be done like this:
 
-```
+```swift
 let alert = AlertOperation(presentAlertFrom: viewController)
 alert.title = NSLocalizedString("Hello World", comment: "Hello World")
 queue.addOperation(alert)
@@ -34,25 +34,25 @@ addCondition(MutuallyExclusive<UIViewController>)
 
 To share mutual exclusion between a number of different Operations, create an `enum` which will be used to define the mutual exclusion. Name it based on the category of operation, for example
 
-```
+```swift
 public enum CoreDataWork { }
 ```
 
 Then in the operation, add a condition for mutual exclusion:
 
-```
+```swift
 addCondition(MutuallyExclusive<CoreDataWork>)
 ```
 
 To use this mutual exclusion in multiple operations it might be useful to create a typealias for this mutual exclusion:
 
-```
+```swift
 public typealias CoreDataExclusive = MutuallyExclusive<CoreDataWork>
 ```
 
 Add it to your operation like this:
 
-```
+```swift
 addCondition(CoreDataExclusive())
 ```
 
