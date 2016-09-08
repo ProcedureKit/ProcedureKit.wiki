@@ -1,3 +1,5 @@
+Please see: [[Updating your app for iOS 10, Xcode 8 & Swift 3]] for Xcode 8 update instructions. 
+
 # Programming Guide
 
 This guide is intended to provide the high level scope and reasoning behind this frameworks classes. *Operations* is a framework of layers, where the lowest level defines base types such as `Operation` and `OperationQueue`. On top of this core foundation, less abstract but very flexible types, such as `BlockOperation`, are defined. Finally at the highest level, specialised final classes such as `CloudKitOperation` are available.
@@ -52,5 +54,4 @@ Feel free to ask questions on Issues in the project. You will likely get a respo
 Lastly, we're going to collect, in no particular order, examples of common tasks and what we consider _best practices_ for solving them here.
 
 - [[Preventing a group's child operations from running, if one fails]] 
-
 
