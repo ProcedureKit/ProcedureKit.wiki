@@ -12,12 +12,16 @@ If you are integrating via Carthage, you will likely need to include usage descr
 
 If you have an app which hasn't made the leap to Xcode 8 yet integrate with *Version 3.3.1 or `swift/2.2` branch*. 
 
+```ruby
+pod 'Operations`, '~> 3.3.0'
+```
+
 # Submitting with Xcode 8, for Swift 2.3 and iOS 10
 
 If you have made the jump to Xcode 8, but are waiting for a Swift 3.0 version of _Operations_ (I'm sorry it's coming!), you can integrate with *Version 3.4.0 or `swift/2.3` branch*. 
 
 ```ruby
-pod 'Operations/+Location`, '~> 3.4.0'
+pod 'Operations`, '~> 3.4.0'
 ```
 
 # Submitting with Xcode 8, for Swift 3.0 and iOS 10
