@@ -1,4 +1,4 @@
-Please see: [[Updating your app for iOS 10, Xcode 8 & Swift 3]] for Xcode 8 update instructions. 
+Please see: [[Xcode 8]] for Xcode 8 update instructions. 
 
 # Programming Guide
 
