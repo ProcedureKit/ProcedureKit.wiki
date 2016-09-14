@@ -1,6 +1,6 @@
 This document describes the various flavours of the _Operations_ framework.
 
-# Xcode 7.3.1, for Swift 2.2 and iOS 9
+# Xcode 7.3.1, for Swift 2.2
 
 If you have an app which hasn't made the leap to Xcode 8 yet integrate with *Version 3.3.1 or `swift/2.2` branch*. 
 
@@ -8,7 +8,7 @@ If you have an app which hasn't made the leap to Xcode 8 yet integrate with *Ver
 pod 'Operations', '~> 3.3.0'
 ```
 
-# Xcode 8, for Swift 2.3 and iOS 10
+# Xcode 8, for Swift 2.3
 
 If you have made the jump to Xcode 8, but are waiting for a Swift 3.0 version of _Operations_ (I'm sorry it's coming!), you can integrate with *Version 3.4.0 or `swift/2.3` branch*. 
 
@@ -16,7 +16,7 @@ If you have made the jump to Xcode 8, but are waiting for a Swift 3.0 version of
 pod 'Operations', '~> 3.4.0'
 ```
 
-# Xcode 8, for Swift 3.0 and iOS 10
+# Xcode 8, for Swift 3.0
 
 If you have made it this far, that means you are on the bleeding edge of _ProcedureKit_ development, which is currently unreleased, but available on the `development` branch.
 
