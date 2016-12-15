@@ -1,4 +1,4 @@
-> ## 🚧 Work-In-Progress
+> ## 🚧 Work-In-Progress 🚧
 > **`> 4.0`**
 > This document is incomplete, and may reference changes/features that are **not yet available** in a public release.
 
