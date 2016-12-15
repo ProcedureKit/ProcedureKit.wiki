@@ -1,3 +1,7 @@
+> ## 🚧 Work-In-Progress 🚧
+> **`> 4.0`**
+> This document is incomplete, and may reference changes/features that are **not yet available** in a public release.
+
 ## Handling Cancellation in Synchronous Procedures
 
 A **synchronous Procedure** performs all of its work in its `execute()` function, and calls `finish()` before returning.
