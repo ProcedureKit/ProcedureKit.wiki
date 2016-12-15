@@ -52,6 +52,6 @@
 
 #### Cancellation
 * [[Handling Cancellation]]
-* [[Synchronous Procedures|cancellation-and-synchronous-procedures]]
-* [[Asynchronous Procedures|cancellation-and-asynchronous-procedures]]
-    - [[Thread-Safety|cancellation-and-asynchronous-procedures-thread-safety]]
+* [[Synchronous Procedures|Handling-Cancellation-in-Synchronous-Procedures]]
+* [[Asynchronous Procedures|Handling-Cancellation-in-Asynchronous-Procedures]]
+    - [[Thread-Safety|Cancellation-and-Asynchronous-Procedures-Thread-Safety]]
