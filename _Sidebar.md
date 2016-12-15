@@ -49,3 +49,9 @@
 * [[Health Capability]]
 * [[Passbook Capability]]
 * [[Photos Capability]]
+
+#### Cancellation
+* [[Handling Cancellation]]
+    - [[Synchronous Procedures|cancellation-and-synchronous-procedures]]
+    - [[Asynchronous Procedures|cancellation-and-asynchronous-procedures]]
+        + [[Thread-Safety|cancellation-and-asynchronous-procedures-thread-safety]]
