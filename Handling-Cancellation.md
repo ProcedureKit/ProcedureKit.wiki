@@ -2,8 +2,6 @@
 > **`> 4.0`**
 > This document is incomplete, and may reference changes/features that are **not yet available** in a public release.
 
-# Handling Cancellation
-
 By default, all Procedures provide a `cancel()` method, which sets `isCancelled` to `true`.
 
 Once cancelled, a Procedure must move to the finished state.
