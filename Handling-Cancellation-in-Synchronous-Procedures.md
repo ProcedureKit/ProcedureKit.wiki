@@ -1,4 +1,4 @@
-# Handling Cancellation in Synchronous Procedures
+## Handling Cancellation in Synchronous Procedures
 
 A **synchronous Procedure** performs all of its work in its `execute()` function, and calls `finish()` before returning.
 
