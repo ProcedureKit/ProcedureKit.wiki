@@ -8,7 +8,7 @@ This guide is organised in the same way, explaining each layer as we go, from bo
 
 ## Getting Started
 
-1. [[What Is Operations?]]
+1. [[What Is ProcedureKit?]]
 2. [[Installing]]
 3. [[MyFirstOperation]]
 4. [[Scheduling]]
@@ -54,4 +54,3 @@ Feel free to ask questions on Issues in the project. You will likely get a respo
 Lastly, we're going to collect, in no particular order, examples of common tasks and what we consider _best practices_ for solving them here.
 
 - [[Preventing a group's child operations from running, if one fails]] 
-
