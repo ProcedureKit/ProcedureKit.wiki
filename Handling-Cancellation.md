@@ -27,20 +27,16 @@ If you want your custom Procedure subclasses to respond to cancellation (i.e. fi
 
 When a Procedure is cancelled, the following order of events occurs:
 
-1. **`procedureWillCancel(withErrors:)`** is called
+1. **`isCancelled`** is set to **`true`**
 
-2. **WillCancel observers** are called
+2. **`procedureDidCancel(withErrors:)`** is called
 
-3. **`isCancelled`** is set to **`true`**
-
-4. **`procedureDidCancel(withErrors:)`** is called
-
-5. **DidCancel observers** are called
+3. **DidCancel observers** are called
 
 ### You can handle cancellation by any combination of:
 1. Checking `isCancelled`.
-2. Will/Did Cancel observers.
-3. Overriding `procedureWillCancel(withErrors:)` / `procedureDidCancel(withErrors:)`
+2. DidCancel observers.
+3. Overriding `procedureDidCancel(withErrors:)`
 
 Generally, the method you choose will be dependent upon the type of Procedure you are writing.
 
