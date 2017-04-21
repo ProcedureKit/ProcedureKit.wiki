@@ -1,7 +1,3 @@
-> ## 🚧 Work-In-Progress 🚧
-> **`> 4.0`**
-> This document is incomplete, and may reference changes/features that are **not yet available** in a public release.
-
 A **synchronous Procedure** performs all of its work in its `execute()` function, and calls `finish()` before returning.
 
 > 💡 Synchronous Procedures are great candidates for the use of occasional `!isCancelled` checks.
