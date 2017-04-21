@@ -1,12 +1,10 @@
-> ## 🚧 Work-In-Progress 🚧
-> **`> 4.0`**
-> This document is incomplete, and may reference changes/features that are **not yet available** in a public release.
-
 By default, all Procedures provide a `cancel()` method, which sets `isCancelled` to `true`.
 
 Once cancelled, a Procedure must move to the finished state.
 
-It is the responsibility of the Procedure subclass to cancel its work and move to the finished state as soon as practical, once the Procedure is cancelled. We call handling cancellation and moving to the finished state quickly once cancelled being **responsive to cancellation**. 
+**It is the responsibility of the Procedure subclass to cancel its work and move to the finished state as soon as practical, once the Procedure is cancelled.**
+
+We call handling cancellation and moving to the finished state quickly once cancelled being **responsive to cancellation**. 
 
 Built-in Procedure subclasses in **ProcedureKit** handle responding to cancellation.  Some examples are:
 
@@ -42,5 +40,5 @@ Generally, the method you choose will be dependent upon the type of Procedure yo
 
 ## Next Step:
 
-- Handling Cancellation in Synchronous Procedures
-- Handling Cancellation in Asynchronous Procedures
+- [[Handling Cancellation in Synchronous Procedures]]
+- [[Handling Cancellation in Asynchronous Procedures]]
