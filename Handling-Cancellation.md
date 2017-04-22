@@ -1,3 +1,5 @@
+![ProcedureKit 4.0+](https://img.shields.io/badge/ProcedureKit-4.0⁺-blue.svg)
+
 By default, all Procedures provide a `cancel()` method, which sets `isCancelled` to `true`.
 
 Once cancelled, a Procedure must move to the finished state.
