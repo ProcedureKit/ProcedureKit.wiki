@@ -1,3 +1,5 @@
+![ProcedureKit 4.0+](https://img.shields.io/badge/ProcedureKit-4.0⁺-blue.svg)
+
 An **asynchronous Procedure** may return from its `execute()` function without finishing, and call `finish()` sometime later - often in a completion block in response to another API call.
 
 For example, take a look at this simplified version of [DelayProcedure](https://github.com/ProcedureKit/ProcedureKit/blob/development/Sources/ProcedureKit/Delay.swift#L61) (part of ProcedureKit):
