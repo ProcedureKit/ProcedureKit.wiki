@@ -1,3 +1,5 @@
+![ProcedureKit 4.0+](https://img.shields.io/badge/ProcedureKit-4.0⁺-blue.svg)
+
 A **synchronous Procedure** performs all of its work in its `execute()` function, and calls `finish()` before returning.
 
 > 💡 Synchronous Procedures are great candidates for the use of occasional `!isCancelled` checks.
