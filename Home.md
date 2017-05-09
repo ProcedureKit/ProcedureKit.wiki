@@ -47,6 +47,13 @@ This guide is organised in the same way, explaining each layer as we go, from bo
 4. [[Custom Logging]]
 5. [[Groups]]
 
+## Migrating to ProcedureKit 4.x
+
+1. [[Migrating from: Foundation.Operation (NSOperation)]]
+2. [[Migrating from: WWDC 2015 "Advanced NSOperations"]]
+2. [[Migrating from: PSOperations]]
+3. [[Migrating from: "Operations" (ProcedureKit) 3.x]]
+
 ## Asking questions & getting help
 
 Feel free to ask questions on Issues in the project. You will likely get a response from Dan or a contributor within a day. If you can share code samples, verbose logs, it often helps. Similarly, searching closed issues might help answer your question too 😀. There is also a Slack team where more free flowed discussion of _Operations_ happens. To join, send [@danthorpe](http://twitter.com/danthorpe) a direct message (they're open to everyone!) including your email address, and you'll receive an invite 😁
