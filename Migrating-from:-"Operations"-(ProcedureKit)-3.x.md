@@ -22,13 +22,13 @@ A cheat-sheet for the `ProcedureKit` replacements for `Operations 3.x` classes:
 
 | Operations 3.x   | ProcedureKit 4.x  |             |
 |----------------|----------------|:--------------------------:|
-| Operation      | Procedure      | [Compare](#-psoperationsoperation--procedure)  |
-| OperationQueue | ProcedureQueue | [Compare](#-psoperationsoperationqueue--procedurequeue) |
-| BlockOperation | BlockProcedure | [Compare](#-psoperationsblockoperation--blockprocedure) |
-| GroupOperation | GroupProcedure | [Compare](#-psoperationsgroupoperation--groupprocedure) |
-| DelayOperation | DelayProcedure | [Compare](#-psoperationsdelayoperation--delayprocedure) |
-| URLSessionTaskOperation | NetworkDataProcedure / NetworkDownloadProcedure / NetworkUploadProcedure | [Compare](#-psoperationsurlsessiontaskoperation--networkprocedures) |
-| MutuallyExclusive | MutuallyExclusive | [Compare](#-psoperationsmutuallyexclusive--mutuallyexclusive-condition) |
+| Operation      | Procedure      | [Compare](#-operation--procedure)  |
+| OperationQueue | ProcedureQueue | [Compare](#-operationqueue--procedurequeue) |
+| BlockOperation | BlockProcedure | [Compare](#-blockoperation--blockprocedure) |
+| GroupOperation | GroupProcedure | [Compare](#-groupoperation--groupprocedure) |
+| DelayOperation | DelayProcedure | [Compare](#-delayoperation--delayprocedure) |
+| URLSessionTaskOperation | NetworkDataProcedure / NetworkDownloadProcedure / NetworkUploadProcedure | [Compare](#-urlsessiontaskoperation--networkprocedures) |
+| MutuallyExclusive | MutuallyExclusive | [Compare](#-mutuallyexclusive--mutuallyexclusive-condition) |
 | RepeatOperation | RepeatProcedure |
 | RetryOperation | RetryProcedure |
 | CloudKitOperation | CloudKitProcedure |
