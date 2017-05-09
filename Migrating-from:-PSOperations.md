@@ -70,7 +70,7 @@ In essentially all cases, `DelayProcedure` can be a drop-in replacement for `PSO
 
 1. `NetworkDataProcedure` is a simple procedure which will perform a data task using URLSession based APIs.
 2. `NetworkDownloadProcedure` is a simple procedure which will perform a download task using URLSession based APIs.
-3. `NetworkUploadProcedure` is a simple procedure which will perform a upload task using URLSession based APIs.
+3. `NetworkUploadProcedure` is a simple procedure which will perform an upload task using URLSession based APIs.
 
 #### Core Differences:
 
@@ -89,7 +89,7 @@ In essentially all cases, `MutuallyExclusive` can be a drop-in replacement for `
 #### Additional Advantages:
 
 - Mutual Exclusivity is now evaluated post-dependencies and condition evaluation (i.e. immediately before execute).
-    - This resolves **several deadlock and unexpected dependency scenarios**, while still ensuring that only one Procedure with each mutual exclusivity category is running simultaneously.
+    - This resolves **several deadlock and unexpected dependency scenarios**, while still ensuring that only one `Procedure` with each mutual exclusivity category is running simultaneously.
     - It also **improves performance** by only acquiring locks in a single request, and only when the `Procedure` is otherwise ready to execute.
 
 # Additional Features
