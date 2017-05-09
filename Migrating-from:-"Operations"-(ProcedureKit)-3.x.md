@@ -131,6 +131,7 @@ In essentially all cases, `DelayProcedure` can be a drop-in replacement for `Del
 
 - 3 classes versus 1
 - `Network*Procedure` only supports the completion block style URLSession API, therefore do not use these procedures if you wish to use delegate based APIs on URLSession.
+- `Network*Procedure` is now initialized with the session, completion handler, and (optionally) the request (and data, in the case of upload) - *not* the URLSessionTask. The `Network*Procedure` is responsible for internally creating the URLSessionTask based on the input parameters.
 
 #### Advantages:
 
