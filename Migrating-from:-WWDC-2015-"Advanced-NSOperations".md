@@ -69,7 +69,9 @@ In essentially all cases, `GroupProcedure` can be a drop-in replacement for Adva
 
 #### Additional Advantages:
 
-- `GroupProcedure` provides enhanced thread-safety and fixes for race conditions / concurrency issues.
+- `GroupProcedure` provides enhanced thread-safety and fixes for race conditions / concurrency issues, including:
+    - `GroupOperation` has race conditions and other issues impacting cancellation, which can result in a cancelled `GroupOperation` finishing without the cancelled flag ever being set.
+    - `GroupOperation` has race conditions impacting error aggregation from children, which can result in crashes or other unexpected behavior.
 - `GroupProcedure` supports customization of the `underlyingQueue` used for its children, the `qualityOfService`, etc.
 - `GroupProcedure` supports suspend / resume.
 - `GroupProcedure` provides overrides to support customizing error handling behavior and customizing added `Operations`.
