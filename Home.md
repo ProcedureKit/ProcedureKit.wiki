@@ -28,24 +28,40 @@ This guide is organised in the same way, explaining each layer as we go, from bo
 3. [[Logging]]
 4. [[Mutual Exclusion]]
 
-## Operations
+## Built-in Procedures
 
-1. [[Block Operation]]
-2. [[Composed Operation]]
-3. [[Gated Operation]]
-4. [[Delay Operation]]
-5. [[Group Operation]]
-6. [[URLSessionTask Operation]]
-7. [[Reachable Operation]]
-8. [[Repeated Operation]]
-9. [[Retry Operation]]
-10. [[CloudKit Operation]]
+1. [[BlockProcedure]]
+2. [[ComposedProcedure]]
+3. [[DelayProcedure]]
+4. [[GroupProcedure]]
+5. [[RepeatedProcedure]]
+6. [[RetryProcedure]]
 
-## iOS Only Operations
-1. [[UI Operation]] 
-2. [[Alert Operation]]
-3. [[Location Operation(s)]]
-4. [[Webpage Operation]]
+## Group Procedure
+
+1. [[GroupProcedure]]
+
+## Networking
+
+1. [[NetworkDataProcedure]]
+2. [[NetworkDownloadProcedure]]
+3. [[NetworkUploadProcedure]]
+4. [[NetworkProcedure]]
+
+## CloudKit
+
+1. [[CloudKitProcedure]]
+
+## Location
+
+1. [[UserLocationProcedure]]
+2. [[ReverseGeocodeProcedure]]
+3. [[ReverseGeocodeUserLocationProcedure]]
+
+## iOS only Procedures
+
+1. [[UIProcedure]] 
+2. [[AlertProcedure]]
 
 ## Advanced
 1. [[Capabilities]]
