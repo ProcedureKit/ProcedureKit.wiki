@@ -14,6 +14,13 @@ This guide is organised in the same way, explaining each layer as we go, from bo
 4. [[Scheduling]]
 5. [[Dependencies]]
 
+## Migrating to ProcedureKit 4.x
+
+1. [[Migrating from: Foundation.Operation (NSOperation)]]
+2. [[Migrating from: WWDC 2015 "Advanced NSOperations"]]
+2. [[Migrating from: PSOperations]]
+3. [[Migrating from: "Operations" (ProcedureKit) 3.x]]
+
 ## Core Library Features
 
 1. [[Observers]]
@@ -46,13 +53,6 @@ This guide is organised in the same way, explaining each layer as we go, from bo
 3. [[Injecting Results]]
 4. [[Custom Logging]]
 5. [[Groups]]
-
-## Migrating to ProcedureKit 4.x
-
-1. [[Migrating from: Foundation.Operation (NSOperation)]]
-2. [[Migrating from: WWDC 2015 "Advanced NSOperations"]]
-2. [[Migrating from: PSOperations]]
-3. [[Migrating from: "Operations" (ProcedureKit) 3.x]]
 
 ## Asking questions & getting help
 
