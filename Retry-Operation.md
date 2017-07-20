@@ -1,0 +1,1 @@
+`RetryProcedure` is a `RepeatProcedure` subclass which can be used to automatically retry another instance of procedure `T` if the first instance finishes with errors.
