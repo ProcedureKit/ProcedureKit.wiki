@@ -21,4 +21,4 @@ When you have the generator class, you can now create a `RetryProcedure` as foll
 let procedureGenerator = ProcedureGenerator(name: "MyFirstProcedure"
 let retryProcedure = RetryProcedure(max: 50, wait: .constant(10), iterator: procedureGenerator, retry: { $1 })
 ```
-Once you add the procedure to the queue, it will execute until `MyFirstProcedure` finishes without error. In `wait` you can specify how long it should wait before triggering the next procedure.
+Once you add the procedure to the queue, it will execute until `MyFirstProcedure` finishes without error. In `wait` you can specify how long it should wait before triggering the next procedure with the [WaitStrategy](http://procedure.kit.run/development/Enums/WaitStrategy.html).
