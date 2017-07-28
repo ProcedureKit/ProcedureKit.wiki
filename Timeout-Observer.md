@@ -1,0 +1,1 @@
+Stops the procedure with an error after the given timeout duration.
