@@ -1,0 +1,1 @@
+Starts a task that allows the procedure to run in the background, when the app is closed.
