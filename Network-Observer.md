@@ -1,0 +1,1 @@
+Displays the network indicator as active, as long as the procedure is running.
